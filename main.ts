@@ -1,7 +1,8 @@
-// Stillwater Ledger — make.fun entry point.
+// Stillwater Ledger — make.fun entry point (revised 2026-12-14).
 //
 // The playable fishing game lives in game/index.html (open it in a desktop
-// browser; fully offline, no network requests). This program is the
+// browser; fully offline, no network requests, keyboard-first controls).
+// This program is the
 // deterministic submission entry: it copies the first screenshot (sorted by
 // filename) from screenshots/ to the output path, defaulting to
 // /output/entry.png. Use --output <path> to override, e.g.
@@ -50,5 +51,5 @@ copyFileSync(source, output);
 chmodSync(output, 0o644);
 
 const bytes = statSync(output).size;
-console.log(`Stillwater Ledger — play game/index.html in a browser.`);
+console.log(`Stillwater Ledger — play game/index.html in a browser (offline, keyboard-first).`);
 console.log(`wrote ${output} (${bytes} bytes) from ${source}`);
